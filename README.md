@@ -4,6 +4,8 @@ Código, lógica e experiências. Meu portfólio reúne projetos, trajetória, c
 
 Gosto de conhecer e entender o porquê do que faço e como cada coisa funciona. Este portfólio acompanha meu caminho: aprender, experimentar e explicar as escolhas por trás das soluções.
 
+Desde novembro de 2026, sou Desenvolvedor Java Júnior na Code Group, com atuação na Núclea. Continuo cursando Ciência da Computação e desenvolvendo projetos para aprofundar minha prática.
+
 **[▶ Explorar o portfólio](https://challenge-one-portfolio-nine.vercel.app/)**
 
 [![Prévia do portfólio de Marcelo Rodrigues no tema escuro](assets/portfolio-inicio-com-jogos.png)](https://challenge-one-portfolio-nine.vercel.app/)
@@ -29,6 +31,8 @@ A área **Jogos** convida a experimentar projetos de estudo e aprender brincando
 No Piano, toque livremente ou ouça e reproduza uma sequência no seu ritmo, com indicação da próxima tecla, feedback visual e resultado. Os jogos web abrem em outra aba; o Jogo da Velha em Java ainda é um projeto de terminal.
 
 ## Por dentro da experiência
+
+A apresentação reúne um painel de perfil e uma linha do tempo. Nos seis projetos principais, “Por dentro do projeto” amplia a leitura das decisões técnicas em uma janela com suporte a teclado; sem JavaScript, o conteúdo permanece disponível pela expansão nativa.
 
 <details>
 <summary>🎮 Navegação por fases e identidade pessoal</summary>

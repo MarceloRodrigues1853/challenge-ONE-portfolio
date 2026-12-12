@@ -22,9 +22,18 @@ O formulário depende de JavaScript e do serviço externo FormSubmit. Sem JavaSc
 
 ## Metadados opcionais do GitHub
 
-O botão Consultar atividade no GitHub busca metadados públicos dos seis projetos selecionados, apenas sob demanda. Mostra último push, linguagem principal e arquivamento; preserva todos os cards locais. Não usa token nem dependências. Há timeout de 8 segundos por consulta e intervalo mínimo de 15 segundos entre tentativas; sucesso completo evita novas consultas na mesma visita. Sem JavaScript, o controle permanece oculto e o conteúdo continua acessível.
+O botão Consultar dados sincronizados busca, sob demanda, o arquivo público `data/github.json` do repositório de perfil MarceloRodrigues1853/MarceloRodrigues1853. Registros ausentes ou inválidos usam como alternativa a API pública do GitHub. Os seis projetos continuam selecionados localmente; metadados podem mostrar último push, linguagem principal, estrelas e arquivamento.
 
-Validação local: respostas simuladas de sucesso, limite 403, falha de rede, dados inválidos, sucesso parcial e timeout; teclado, temas e larguras 320/375/1440. Consulta real da API validada em 04/10/2026: os seis projetos retornaram metadados, sem erros JavaScript.
+O feed pode atualizar o nome e contatos validados. O cargo local marcado com `data-local-career-focus` tem prioridade sobre o campo remoto, preservando a apresentação revisada. Dados remotos são inseridos como texto, sem HTML. Não usa token nem dependências. Há timeout de 8 segundos por consulta e intervalo mínimo de 15 segundos entre tentativas; sucesso completo evita novas consultas na mesma visita. Sem JavaScript, o controle fica oculto e os cards continuam disponíveis.
+
+Revisão em 11/12/2026: sucesso pelo feed, fallback para API, sucesso parcial com 403, respostas inválidas e timeout foram simulados localmente. Conferidos conteúdo local preservado, título profissional, rejeição de contatos inválidos e intervalo entre tentativas. Essas simulações não verificam a disponibilidade atual dos serviços externos.
+
+## Leitura ampliada dos projetos
+
+`project-stories.js` amplia as decisões dos seis projetos em um diálogo nativo, reutilizando apenas conteúdo local dos cards. Escape e o botão Fechar encerram a leitura e devolvem o foco ao atalho de origem. Sem JavaScript ou suporte a dialog, os details nativos continuam funcionando. O visual complementar fica em `portfolio-experience.css`.
+
+A revisão local de 11/12/2026 conferiu os seis diálogos, teclado, retorno de foco, temas e ausência de transbordamento nas larguras 320/375/768/1440. Logotipos locais dos atalhos de plataformas também foram verificados. Nenhuma mensagem real foi enviada.
+
 
 
 ## Checklist de alterações de interface

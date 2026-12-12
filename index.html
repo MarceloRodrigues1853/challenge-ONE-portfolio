@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
 
-    <title>Marcelo Rodrigues | Desenvolvedor Back-end Júnior</title>
+    <title>Marcelo Rodrigues | Desenvolvedor Backend Júnior</title>
     <meta
       name="description"
 
-      content="Portfólio de Marcelo Rodrigues, desenvolvedor Back-end Júnior e estudante de Ciência da Computação. Projetos em Go, Java e Node.js, formação e credenciais verificáveis."
+      content="Portfólio de Marcelo Rodrigues, desenvolvedor Java Júnior na Code Group, com atuação na Núclea e estudante de Ciência da Computação. Projetos, formação e credenciais verificáveis."
     />
     <meta name="author" content="Marcelo Rodrigues" />
     <meta name="theme-color" content="#2A7AE4" />
@@ -45,6 +45,7 @@
     </script>
     <!-- Folha de estilo principal -->
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="portfolio-experience.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -105,8 +106,8 @@
             <h1 class="hero__title">
               Olá, eu sou <span class="hero__name">Marcelo Rodrigues</span>
             </h1>
-            <p class="hero__subtitle">Desenvolvedor Back-end Júnior.<br />Go, Java e Node.js para transformar regras de negócio em APIs.</p>
-            <p class="hero__description">Estudante de Ciência da Computação, com prática em aplicações full stack, cloud e IA. Busco minha primeira oportunidade como estagiário ou desenvolvedor back-end júnior.</p>
+            <p class="hero__subtitle" data-local-career-focus>Desenvolvedor Backend Júnior.<br />Java, Go e Node.js para transformar regras de negócio em APIs.</p>
+            <p class="hero__description">Atuo como Desenvolvedor Java Júnior na Code Group, em projetos da Núclea. Gosto de entender o porquê das decisões e como cada parte de uma aplicação funciona.</p>
             <p class="hero__stack">APIs REST <span aria-hidden="true">/</span> PostgreSQL <span aria-hidden="true">/</span> Docker</p>
 
             <div class="hero__cta">
@@ -148,17 +149,19 @@
             </ul>
           </div>
 
-          <div class="hero__image-wrapper">
-            <span class="profile-label">PLAYER PROFILE / 01</span>
-            <div class="hero__avatar-frame">
-              <img
-                src="assets/foto_perfil_atualizada.jpeg"
-                alt="Foto de perfil de Marcelo Rodrigues"
-                class="hero__avatar" width="1254" height="1254" fetchpriority="high" decoding="async"
-              />
+          <aside class="developer-window" aria-label="Meu perfil em poucas linhas">
+            <div class="developer-window__bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>marcelo / perfil.dev</span><span aria-hidden="true">01</span></div>
+            <div class="developer-window__identity">
+              <img src="assets/foto_perfil_atualizada.jpeg" alt="Foto de Marcelo Rodrigues" width="1254" height="1254" class="developer-window__photo" fetchpriority="high" decoding="async" />
+              <div><span class="profile-label">QUEM ESTÁ POR TRÁS DO CÓDIGO</span><p class="profile-caption">Marcelo Rodrigues <span>Backend Júnior · Ciência da Computação</span></p></div>
             </div>
-            <p class="profile-caption">Marcelo Rodrigues <span>Back-end Júnior · Ciência da Computação</span></p>
-          </div>
+            <dl class="developer-window__facts">
+              <div><dt><span aria-hidden="true">&gt;</span> atuação</dt><dd>Code Group <span>/ Núclea</span></dd></div>
+              <div><dt><span aria-hidden="true">&gt;</span> construindo</dt><dd>APIs, integrações e projetos de estudo</dd></div>
+              <div><dt><span aria-hidden="true">&gt;</span> meu jeito de aprender</dt><dd>Entender. Experimentar. Explicar.</dd></div>
+            </dl>
+            <a class="developer-window__link" href="#sobremim">Conhecer minha trajetória <span aria-hidden="true">↗</span></a>
+          </aside>
         </div>
       </section>
 
@@ -192,11 +195,19 @@
 
           <div class="about__card">
             <div class="about__text">
-              <p>Sou <strong>Marcelo Rodrigues</strong>, estudante de Ciência da Computação na Anhanguera, com conclusão prevista para <strong>outubro de 2027</strong>. Busco minha primeira oportunidade em desenvolvimento, com foco em back-end.</p>
+              <p>Sou <strong>Marcelo Rodrigues</strong>, estudante de Ciência da Computação na Anhanguera, com conclusão prevista para <strong>outubro de 2027</strong>. Desde <strong>novembro de 2026</strong>, sou <strong>Desenvolvedor Java Júnior na Code Group</strong>, com atuação na <strong>Núclea</strong>, iniciando minha primeira experiência profissional em tecnologia.</p>
               <p>Tenho prática em projetos com <strong>Go, Java, JavaScript, Python e SQL</strong>. Desenvolvo APIs REST e integrações com PostgreSQL e MySQL, usando Git/GitHub, Docker, testes automatizados e GitHub Actions. No sistema de pedidos em Go, exploro DDD, Clean Architecture, RabbitMQ, Saga e observabilidade.</p>
-              <p>Minha trajetória anterior em operações e atendimento fortaleceu organização, comunicação e resolução de problemas. Quero colaborar com uma equipe e evoluir entregando software bem estruturado.</p>
+              <p>Minha trajetória anterior em operações e atendimento fortaleceu organização, comunicação e resolução de problemas. Nesta nova etapa, meu foco é conhecer o trabalho da equipe, contribuir nas entregas e aprofundar minha prática em desenvolvimento.</p>
               <div class="content-links"><a href="https://www.linkedin.com/in/marcelorodriguesdev1853/" target="_blank" rel="noopener noreferrer" class="source-link">Perfil profissional no LinkedIn</a> <a href="https://github.com/MarceloRodrigues1853" target="_blank" rel="noopener noreferrer" class="source-link">Código e projetos no GitHub</a> <a class="source-link" href="#skills">Conhecer minha stack</a></div>
             </div>
+          </div>
+          <div class="career-path" aria-labelledby="careerTitle">
+            <div class="career-path__intro"><span class="section-tag">Em construção contínua</span><h3 id="careerTitle">Da experiência com pessoas<br />à construção de software.</h3><p>Cada etapa contribui para a forma como aprendo, colaboro e resolvo problemas.</p></div>
+            <ol class="career-path__list">
+              <li><span class="career-path__date">Desde nov. de 2026</span><h4>Desenvolvedor Java Júnior</h4><p>Code Group · atuação na Núclea</p><span class="career-path__current">Atuação atual</span></li>
+              <li><span class="career-path__date">Graduação em andamento</span><h4>Ciência da Computação</h4><p>Anhanguera · conclusão prevista para outubro de 2027</p></li>
+              <li><span class="career-path__date">Experiência anterior</span><h4>Operações e atendimento</h4><p>Organização, comunicação e resolução de problemas que levo para o desenvolvimento.</p></li>
+            </ol>
           </div>
         </div>
       </section>
@@ -211,12 +222,12 @@
 
           <p class="content-intro">Tecnologias praticadas em projetos e formações. A stack reúne o perfil profissional e os repositórios, sem níveis de proficiência inventados.</p>
           <div class="skills__grid"><article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">01</span><h3 class="skill-card__name">Backend</h3><p class="stack-card__tools">Go · Java · Node.js · Express · Spring Boot</p><p class="skill-card__level">APIs REST, regras de negócio e arquitetura em camadas</p></article>
-<article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">02</span><h3 class="skill-card__name">Frontend</h3><p class="stack-card__tools">React · TypeScript · JavaScript · HTML · CSS · Vite</p><p class="skill-card__level">Interfaces e integração com APIs</p></article>
-<article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">03</span><h3 class="skill-card__name">Dados</h3><p class="stack-card__tools">PostgreSQL · MySQL · TiDB Cloud · SQL</p><p class="skill-card__level">Persistência relacional e consultas parametrizadas</p></article>
+<article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">02</span><h3 class="skill-card__name">Frontend</h3><p class="stack-card__tools">Angular · TypeScript · React · JavaScript · HTML · CSS · Vite</p><p class="skill-card__level">Interfaces e integração com APIs</p></article>
+<article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">03</span><h3 class="skill-card__name">Dados</h3><p class="stack-card__tools">PostgreSQL · MySQL · TiDB Cloud · SQL · DBeaver</p><p class="skill-card__level">Bancos relacionais, consultas SQL e exploração de dados</p></article>
 <article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">04</span><h3 class="skill-card__name">Cloud & DevOps</h3><p class="stack-card__tools">Oracle Cloud Infrastructure (OCI) · AWS · Google Cloud · Docker · Linux · GitHub Actions</p><p class="skill-card__level">Containers, serviços de nuvem e CI/CD</p></article>
 <article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">05</span><h3 class="skill-card__name">IA aplicada</h3><p class="stack-card__tools">Python · CrewAI · Gemini · LangGraph · RAG</p><p class="skill-card__level">Agentes e recuperação de evidências documentais</p></article>
-<article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">06</span><h3 class="skill-card__name">Segurança & qualidade</h3><p class="stack-card__tools">OAuth 2.0 · OpenID Connect · JWT · Testes · Prometheus</p><p class="skill-card__level">Autenticação, testes e observabilidade</p></article></div>
-          <p class="source-note">Fontes: <a href="https://www.linkedin.com/in/marcelorodriguesdev1853/" target="_blank" rel="noopener noreferrer" class="source-link">LinkedIn</a> e <a href="https://github.com/MarceloRodrigues1853/MarceloRodrigues1853/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="source-link">perfil no GitHub</a>.</p>
+<article class="skill-card stack-card"><span class="stack-card__number" aria-hidden="true">06</span><h3 class="skill-card__name">Segurança & qualidade</h3><p class="stack-card__tools">OAuth 2.0 · OpenID Connect · JWT · Bruno · Testes · Prometheus</p><p class="skill-card__level">Autenticação, verificação de APIs, testes e observabilidade</p></article></div>
+          <p class="source-note">Fontes: informações do titular, <a href="https://www.linkedin.com/in/marcelorodriguesdev1853/" target="_blank" rel="noopener noreferrer" class="source-link">LinkedIn</a> e <a href="https://github.com/MarceloRodrigues1853/MarceloRodrigues1853/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="source-link">perfil no GitHub</a>.</p>
         </div>
       </section>
 
@@ -298,7 +309,15 @@
 <div class="credentials-heading"><h3>Selos &amp; certificações</h3><a href="https://www.credly.com/users/marcelo-rodrigues.26e8de27/badges/credly" target="_blank" rel="noopener noreferrer" class="source-link">Abrir carteira completa no Credly</a></div>
 <p class="source-note">Destaques alinhados ao meu foco em backend, cloud, segurança e IA aplicada. A organização considera a plataforma de consulta; o emissor permanece indicado em cada card.</p>
 <nav class="credential-highlights" aria-label="Credenciais em destaque"><a href="#credential-oracle"><span>Cloud · Oracle</span><strong>OCI Foundations Associate</strong><span>Ver credencial ↓</span></a><a href="#credential-cybersecurity"><span>Segurança · Coursera / Credly</span><strong>Google Cybersecurity</strong><span>Ver credencial ↓</span></a><a href="#credential-cloud"><span>Cloud · Credly</span><strong>Google Cloud Foundations</strong><span>Ver credencial ↓</span></a><a href="#credential-ia"><span>IA · Coursera</span><strong>Fundamentos de IA Generativa</strong><span>Ver credencial ↓</span></a></nav>
-<nav class="credential-platform-nav" aria-label="Plataformas de certificados"><a href="#cert-oracle">Oracle / CertView</a><a href="#cert-coursera">Coursera</a><a href="#cert-credly">Credly</a><a href="#cert-dio">DIO</a><a href="#cert-alura">Alura / Oracle ONE</a><a href="#cert-proz">Proz / Talento Cloud</a><a href="#cert-estudar">Fundação Estudar</a></nav>
+<nav class="credential-platform-nav" aria-label="Plataformas de certificados">
+  <a href="#cert-oracle"><span class="platform-mark platform-mark--wide"><img src="assets/oracle-logo.png" alt="" width="72" height="36" loading="lazy" decoding="async" /></span><span>Oracle / CertView</span></a>
+  <a href="#cert-coursera"><span class="platform-mark platform-mark--wide"><img src="assets/cursera.svg" alt="" width="72" height="36" loading="lazy" decoding="async" /></span><span>Coursera</span></a>
+  <a href="#cert-credly"><span class="platform-mark platform-mark--wide platform-mark--credly"><img src="assets/credly-logo.svg" alt="" width="72" height="36" loading="lazy" decoding="async" /></span><span>Credly</span></a>
+  <a href="#cert-dio"><span class="platform-mark platform-mark--wide"><img src="assets/logo-full.svg" alt="" width="72" height="36" loading="lazy" decoding="async" /></span><span>DIO</span></a>
+  <a href="#cert-alura"><span class="platform-mark platform-mark--pair"><img src="assets/alura-img.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><img src="assets/logotipo-ONE1.svg" alt="" width="48" height="36" loading="lazy" decoding="async" /></span><span>Alura / Oracle ONE</span></a>
+  <a href="#cert-proz"><span class="platform-mark platform-mark--tall"><img src="assets/Proz.png" alt="" width="48" height="36" loading="lazy" decoding="async" /></span><span>Proz / Talento Cloud</span></a>
+  <a href="#cert-estudar"><span class="platform-mark"><img src="assets/FE.png" alt="" width="48" height="36" loading="lazy" decoding="async" /></span><span>Fundação Estudar</span></a>
+</nav>
 <section class="credential-platform" id="cert-oracle" aria-labelledby="cert-oracleTitle"><h4 id="cert-oracleTitle">Oracle / CertView</h4><p class="source-note">Certificação Oracle com link individual e validade informada.</p><div class="badges__grid"><article class="badge-card" id="credential-oracle">
             <img src="assets/oracle-oci-foundations-2025.png" class="badge-card__image--oracle" alt="" width="96" height="96" loading="lazy" decoding="async">
             <div>
@@ -512,7 +531,7 @@
             <h2 class="section-title">Projetos em Destaque</h2>
           </div>
 
-          <p class="content-intro">Seleção de aplicações e estudos com código, documentação e decisões técnicas. Descrições baseadas nos READMEs dos repositórios e no LinkedIn.</p>
+          <p class="content-intro">Além da interface, as escolhas por trás do código. Explore cada projeto para conhecer sua proposta e as decisões registradas na documentação.</p>
           <div class="github-controls" id="githubControls" hidden><button type="button" class="btn btn--outline" id="githubLoad">Consultar atividade no GitHub</button><p id="githubStatus" class="source-note" role="status" aria-live="polite">Consulta opcional. As descrições e demos abaixo permanecem disponíveis sem conexão.</p></div>
           <div class="projects__grid curated-projects">
           <article class="project-card">
@@ -1001,8 +1020,14 @@
       </div>
     </footer>
 
+    <dialog class="project-story" id="projectStory" aria-labelledby="projectStoryTitle">
+      <div class="project-story__bar"><span>POR DENTRO DO PROJETO</span><button type="button" class="project-story__close" aria-label="Fechar detalhes do projeto" autofocus>Fechar <span aria-hidden="true">×</span></button></div>
+      <div class="project-story__content" id="projectStoryContent"></div>
+    </dialog>
+
     <!-- Script de Validação e Funcionalidades -->
     <script src="validate.js"></script>
     <script src="github-projects.js" defer></script>
+    <script src="project-stories.js" defer></script>
   </body>
 </html>
