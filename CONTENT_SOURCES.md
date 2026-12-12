@@ -146,3 +146,37 @@ Links das três demos foram obtidos dos READMEs. A disponibilidade atual não fo
 - Interface pública consultada em https://marcelorodrigues1853.github.io/simulador-piano/: controles de áudio, treino de oito toques sem cronômetro e tutorial ouvir/praticar. Removido aviso de volume em revisão, que descrevia uma versão anterior.
 - Capa real em assets/jogo-piano.png capturada da cópia local em C:/Projetos/Jogos/Simulador-piano, compatível visualmente com a interface pública observada. Não representa uma nova auditoria de equivalência integral de arquivos.
 - Partitura, repertório, desafios de ritmo e fases permanecem planos futuros. Nenhum áudio ou jogo incorporado automaticamente ao portfólio.
+
+
+## Atualização profissional — 23/11/2026
+
+- [Experiência no LinkedIn](https://www.linkedin.com/in/marcelorodriguesdev1853/details/experience/): conferido na sessão do titular: Desenvolvedor Java Júnior, Code Group, tempo integral, remoto, desde novembro de 2026. A publicação recente do titular também anuncia esse cargo como primeira oportunidade profissional em tecnologia.
+- Atuação na Núclea e início em 23/11/2026 informados diretamente por Marcelo nesta conversa. Contratante e cliente são apresentados separadamente; não foi atribuído vínculo direto com a Núclea.
+- Substituídas as menções atuais à busca da primeira oportunidade. O registro de consulta de outubro no início deste arquivo é histórico, anterior à contratação.
+- A apresentação profissional local tem prioridade sobre o campo career_focus de feeds remotos para evitar que dados anteriores restaurem o título antigo. Demais alterações já existentes em github-projects.js foram preservadas.
+- Não foram atribuídos resultados, responsabilidades específicas ou domínio de ferramentas com base no início do vínculo. Título e seção Sobre do LinkedIn atualizados após aprovação explícita de Marcelo em 23/11/2026, preservando parágrafos e sem alterar o cargo cadastrado na experiência.
+
+
+## Referência visual e leitura dos projetos — 11/12/2026
+
+- [Publicação de Maria Julia Felix](https://www.linkedin.com/feed/update/urn:li:activity:7537244388012396545/) e [portfólio apresentado](https://portifolio-dusky-chi-39.vercel.app/) consultados no navegador. Referências adotadas: painel de apresentação inspirado em terminal, trajetória em linha do tempo e leitura ampliada de projetos.
+- Implementação própria em HTML/CSS/JavaScript nativos, preservando a paleta azul, a foto de Marcelo e a navegação direta. Não foram copiados código, imagens, textos de projetos, depoimentos ou marcas da referência. Não foram adicionadas fases bloqueadas, pontuação, efeitos sazonais ou novas dependências.
+- A linha do tempo reutiliza os dados já registrados de Code Group/Núclea, graduação Anhanguera e experiência anterior em operações/atendimento. Nenhuma responsabilidade ou resultado corporativo foi acrescentado.
+- Os detalhes ampliados dos seis projetos reutilizam descrições, decisões, avisos e links já presentes nos cards. A janela não afirma uma nova verificação de código ou demos. Sem JavaScript ou suporte a dialog, a expansão nativa permanece disponível.
+
+
+## Logotipos nos atalhos de plataformas — 11/12/2026
+
+- Reutilizados assets/cursera.svg, logo-full.svg (DIO), alura-img.png, logotipo-ONE1.svg, Proz.png e FE.png, já associados às respectivas plataformas neste projeto.
+- Oracle: arquivo Oracle logo.png do pacote oficial https://www.oracle.com/a/pr/docs/oracle-logo.zip, vinculado em https://www.oracle.com/news/resources/. Salvo localmente em assets/oracle-logo.png.
+- Credly: imagem https://info.credly.com/hubfs/Credly_images_2022/Logo-1.svg, apresentada no site oficial https://info.credly.com/. Salva localmente em assets/credly-logo.svg.
+- Logos identificam os destinos de navegação e não representam novas credenciais ou endosso. Mantidos nomes textuais, navegação por âncoras e funcionamento sem JavaScript; imagens decorativas com alt vazio para não repetir o nome do link.
+
+
+## Tecnologias em uso — 11/12/2026
+
+- Marcelo informou uso atual de Angular e confirmou os nomes Bruno e DBeaver nesta conversa. Incluídos Angular no card Frontend, DBeaver em Dados e Bruno em Segurança & qualidade.
+- TypeScript, HTML, CSS, PostgreSQL e Docker já constavam da stack e foram preservados. Não foram acrescentadas versões, níveis de domínio ou resultados profissionais.
+- A nota de fontes da seção passa a incluir informações do titular, pois esta atualização não depende de já constar no LinkedIn ou no GitHub.
+
+- Após revisão com Marcelo, mantido o atalho Alura / Oracle ONE com os dois logotipos, preservando a identificação da parceria.
